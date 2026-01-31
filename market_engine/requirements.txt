@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+sqlalchemy
+psycopg2-binary
+python-dotenv
+pandas
+openpyxl
+openai
+google-generativeai
+apscheduler
+numpy
+pydantic
+pydantic-settings
